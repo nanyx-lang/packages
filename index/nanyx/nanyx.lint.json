@@ -1,5 +1,17 @@
 {
   "name": "nanyx.lint",
   "repository": "https://github.com/nanyx-lang/nanyx",
-  "versions": []
+  "versions": [
+    {
+      "version": "0.55.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.55.0/nanyx.lint-0.55.0.nyxpkg",
+      "sha256": "b7a3ea602db52ec085d03eaa774bbd036d0619aa058c874cd5f6d982a63d0ffd",
+      "nanyx": "0.55",
+      "dependencies": {
+        "nanyx.analysis": "0.55.0"
+      },
+      "unlisted": false,
+      "available": true
+    }
+  ]
 }
