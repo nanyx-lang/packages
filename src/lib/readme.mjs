@@ -53,8 +53,17 @@ export function renderReadme(text, { owner, repo, tag, path }) {
   });
 }
 
-// The names a README is looked for under, at the root of the repository, in GitHub's order of preference.
+// The names a README is looked for under, in GitHub's order of preference.
 const README_NAMES = ["README.md", "readme.md", "Readme.md", "README.markdown", "README"];
+
+/**
+ * The paths in its repository a package's README is looked for at, first found first: the package's own directory,
+ * `packages/<name>/`, as a repository that holds several packages has them, and then the repository's root.
+ */
+export function readmePaths(name) {
+  const directories = name ? [`packages/${name}/`, ""] : [""];
+  return directories.flatMap((directory) => README_NAMES.map((file) => directory + file));
+}
 
 async function getText(url) {
   const response = await fetch(url, { headers: { "User-Agent": "nanyx-packages" }, signal: AbortSignal.timeout(20_000) });
@@ -64,12 +73,13 @@ async function getText(url) {
 }
 
 /**
- * The README at the root of `owner/repo` at `tag`, as HTML (null if it has none), read from the repository's raw
- * files, which need no token; or, if it can't be read, why not, so the page can say so and the build goes on.
+ * The README of the package `name` in `owner/repo` at `tag`, its own or else the repository's (see `readmePaths`), as
+ * HTML (null if it has none), read from the repository's raw files, which need no token; or, if it can't be read, why
+ * not, so the page can say so and the build goes on.
  */
-export async function readReadme({ owner, repo, tag }) {
+export async function readReadme({ owner, repo, tag, name }) {
   try {
-    for (const path of README_NAMES) {
+    for (const path of readmePaths(name)) {
       const text = await getText(`https://raw.githubusercontent.com/${owner}/${repo}/${encodeURIComponent(tag)}/${path}`);
       if (text !== null) return { readme: path.endsWith("README") ? `<pre>${escapeHtml(text)}</pre>` : renderReadme(text, { owner, repo, tag, path }), problem: null };
     }

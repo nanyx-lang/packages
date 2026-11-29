@@ -4,7 +4,25 @@ import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { compilersOf, packages, tagOf } from "../src/lib/packages.mjs";
-import { renderReadme } from "../src/lib/readme.mjs";
+import { readmePaths, renderReadme } from "../src/lib/readme.mjs";
+
+test("a package's README is looked for in its own directory, packages/<name>/, before the repository's root", () => {
+  const paths = readmePaths("nanyx.fs");
+  assert.equal(paths[0], "packages/nanyx.fs/README.md");
+  assert.ok(paths.indexOf("README.md") > paths.indexOf("packages/nanyx.fs/README"));
+  assert.deepEqual(readmePaths(undefined), ["README.md", "readme.md", "Readme.md", "README.markdown", "README"]);
+});
+
+test("a package's own README links relative to its directory", () => {
+  const html = renderReadme("[docs](docs/guide.md) and [the repository's licence](../../LICENSE)", {
+    owner: "nanyx-lang",
+    repo: "nanyx",
+    tag: "compiler/0.59.0",
+    path: "packages/nanyx.fs/README.md",
+  });
+  assert.ok(html.includes('href="https://github.com/nanyx-lang/nanyx/blob/compiler%2F0.59.0/packages/nanyx.fs/docs/guide.md"'));
+  assert.ok(html.includes('href="https://github.com/nanyx-lang/nanyx/blob/compiler%2F0.59.0/LICENSE"'));
+});
 
 test("package listing keeps index order and selects the last available, listed version", (t) => {
   const root = mkdtempSync(join(tmpdir(), "nanyx-packages-"));

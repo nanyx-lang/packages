@@ -11,7 +11,7 @@ export async function getStaticPaths() {
       const shown = entry.versions.find((version) => version.latest) ?? entry.versions[0];
       const tag = shown ? tagOf(shown) : null;
       const [description, readme] = entry.github
-        ? await Promise.all([readDescription(entry.github), tag ? readReadme({ ...entry.github, tag }) : { readme: null, problem: null }])
+        ? await Promise.all([readDescription(entry.github), tag ? readReadme({ ...entry.github, tag, name: entry.name }) : { readme: null, problem: null }])
         : [null, { readme: null, problem: null }];
       return { params: { name: entry.name }, props: { entry, tag, shown, description, ...readme } };
     }),
