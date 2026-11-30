@@ -39,14 +39,15 @@ export function readManifestJson(json) {
   else
     for (const dependency of list) {
       const label = dependency?.package ?? dependency?.module ?? JSON.stringify(dependency);
-      const fromIndex =
-        isRecord(dependency) &&
-        typeof dependency.package === "string" &&
-        typeof dependency.version === "string" &&
-        Object.keys(dependency).every((key) => key === "package" || key === "version");
-      if (fromIndex) dependencies[dependency.package] = dependency.version;
+      const fromIndex = indexVersionOf(dependency);
+      if (fromIndex !== undefined) dependencies[dependency.package] = fromIndex;
       else problems.push(`the dependency ${label} doesn't come from the index, so the package can't be published`);
     }
+  // A file from GitHub, a module of the package, is on GitHub, as a dependency there is.
+  const modules = manifest.modules ?? [];
+  if (Array.isArray(modules))
+    for (const module of modules)
+      problems.push(`the module ${module?.name ?? JSON.stringify(module)} is on GitHub, so the package can't be published`);
   return { name, version, nanyx, repository, dependencies, problems };
 }
 
@@ -72,4 +73,20 @@ export function packageFiles(buffer) {
   if (!files.some((f) => !f.path.includes("/") && f.path.endsWith(MANIFEST_EXTENSION)))
     return { problems: [`the asset has no ${MANIFEST_EXTENSION} manifest at its root`] };
   return { files };
+}
+
+/**
+ * The versions of a package from the index that `dependency`, an entry of a manifest's `dependencies`, accepts, as the
+ * compiler's JSON for it writes them, or undefined if it comes from elsewhere: `{ package, from: { "#version": "1.2" } }`
+ * since the compiler writes a `from` tag (nanyx-lang/nanyx#3388), or `{ package, version: "1.2" }`, as releases made
+ * before it keep.
+ */
+function indexVersionOf(dependency) {
+  if (!isRecord(dependency) || typeof dependency.package !== "string") return undefined;
+  const keys = Object.keys(dependency);
+  const from = dependency.from;
+  if (keys.every((key) => key === "package" || key === "from") && isRecord(from) && Object.keys(from).length === 1 && typeof from["#version"] === "string")
+    return from["#version"];
+  if (keys.every((key) => key === "package" || key === "version") && typeof dependency.version === "string") return dependency.version;
+  return undefined;
 }
