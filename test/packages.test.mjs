@@ -77,6 +77,11 @@ test("a package's versions are listed newest first, each marked, with its asset'
   assert.equal(tagOf(entry.versions[2]), "v1.1.0");
 });
 
+test("a release tag with a slash in it, as the compiler's are, is read whole", () => {
+  const url = "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.60.0/nanyx.cli.host-0.60.0.nyxpkg";
+  assert.equal(tagOf({ version: "0.60.0", url }), "compiler/0.60.0");
+});
+
 test("a version's nanyx names that compiler or later, or with = that compiler only", () => {
   assert.equal(compilersOf("0.43"), "Nanyx 0.43 or later");
   assert.equal(compilersOf("=0.43.0"), "Nanyx 0.43.0 only");

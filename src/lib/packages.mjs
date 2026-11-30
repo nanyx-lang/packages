@@ -46,8 +46,11 @@ export function compilersOf(nanyx) {
   return nanyx.startsWith("=") ? `Nanyx ${nanyx.slice(1)} only` : `Nanyx ${nanyx} or later`;
 }
 
-/** The release tag a version's asset was downloaded from, from its address, or else `v<version>`. */
+/**
+ * The release tag a version's asset was downloaded from, from its address, or else `v<version>`. A tag may hold a
+ * slash, as the compiler's `compiler/0.60.0` does, so it is all of the path between `download/` and the file's name.
+ */
 export function tagOf(version) {
-  const match = /\/releases\/download\/([^/]+)\//.exec(version.url ?? "");
+  const match = /\/releases\/download\/(.+)\/[^/]+$/.exec(version.url ?? "");
   return match ? decodeURIComponent(match[1]) : `v${version.version}`;
 }
