@@ -199,6 +199,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.62.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.62.0/nanyx.fs-0.62.0.nyxpkg",
+      "sha256": "0fcfdfeaaaa27e6c9e6d01801660f58e1b76be850ae30c8400a0465d18d3d051",
+      "nanyx": "0.62",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
