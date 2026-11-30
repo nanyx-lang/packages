@@ -33,6 +33,44 @@ test("a dependency found by its path or on GitHub can't be published", () => {
   ]);
 });
 
+test("a dependency's from tag gives the versions from the index it accepts, as its version did before", () => {
+  const manifest = {
+    package: { name: "acme.web", version: "1.2.0" },
+    dependencies: [
+      { package: "acme.core", from: { "#version": "^2.1" } },
+      { package: "acme.json", version: "1.0" },
+      { package: "acme.util", from: { "#path": "../util" } },
+      { package: "acme.http", from: { "#github": { repo: "acme/http", commit: "1f8ae8b3c9d04e5f6a7b8c9d0e1f2a3b4c5d6e7f" } } },
+    ],
+    modules: [{ name: "retry", from: { "#github": { repo: "acme/snippets/retry.nyx", commit: "1f8ae8b3c9d04e5f6a7b8c9d0e1f2a3b4c5d6e7f" } } }],
+  };
+  const read = readManifestJson(manifest);
+  assert.deepEqual(read.dependencies, { "acme.core": "^2.1", "acme.json": "1.0" });
+  assert.deepEqual(read.problems, [
+    "the dependency acme.util doesn't come from the index, so the package can't be published",
+    "the dependency acme.http doesn't come from the index, so the package can't be published",
+    "the module retry is on GitHub, so the package can't be published",
+  ]);
+});
+test("a dependency's from tag gives the versions from the index it accepts, as its version did before", () => {
+  const manifest = {
+    package: { name: "acme.web", version: "1.2.0" },
+    dependencies: [
+      { package: "acme.core", from: { "#version": "^2.1" } },
+      { package: "acme.json", version: "1.0" },
+      { package: "acme.util", from: { "#path": "../util" } },
+      { package: "acme.http", from: { "#github": { repo: "acme/http", commit: "1f8ae8b3c9d04e5f6a7b8c9d0e1f2a3b4c5d6e7f" } } },
+    ],
+    modules: [{ name: "retry", from: { "#github": { repo: "acme/snippets/retry.nyx", commit: "1f8ae8b3c9d04e5f6a7b8c9d0e1f2a3b4c5d6e7f" } } }],
+  };
+  const read = readManifestJson(manifest);
+  assert.deepEqual(read.dependencies, { "acme.core": "^2.1", "acme.json": "1.0" });
+  assert.deepEqual(read.problems, [
+    "the dependency acme.util doesn't come from the index, so the package can't be published",
+    "the dependency acme.http doesn't come from the index, so the package can't be published",
+    "the module retry is on GitHub, so the package can't be published",
+  ]);
+});
 test("a manifest without a version, or with a field of the wrong kind, says so", () => {
   assert.deepEqual(readManifestJson({ package: { name: "acme.web" } }).problems, ["the manifest has no package.version"]);
   assert.deepEqual(readManifestJson({ package: { name: "acme.web", version: "1.0.0", nanyx: ["0.14"] } }).problems, [
