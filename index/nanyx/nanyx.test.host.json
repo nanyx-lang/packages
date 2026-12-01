@@ -205,6 +205,19 @@
       },
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.67.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.67.0/nanyx.test.host-0.67.0.nyxpkg",
+      "sha256": "1093383daf7d04030bdea6e27c98e2c4a8e96c619e9623ab7491e9b33e8b093e",
+      "nanyx": "=0.67.0",
+      "dependencies": {
+        "nanyx.cli": "0.67.0",
+        "nanyx.fs": "0.67.0",
+        "nanyx.wasi": "0.67.0"
+      },
+      "unlisted": false,
+      "available": true
     }
   ]
 }
