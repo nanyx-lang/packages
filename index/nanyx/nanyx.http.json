@@ -262,6 +262,24 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.69.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.69.0/nanyx.http-0.69.0.nyxpkg",
+      "sha256": "7bafad5e227a661cc52fba8352787d85c64a3e6c71eec4c46e7b9b4672241daf",
+      "nanyx": "0.69",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    },
+    {
+      "version": "0.70.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.70.0/nanyx.http-0.70.0.nyxpkg",
+      "sha256": "c88fbb88d5e80b13c6f5a56ce6c635552153e5c749675391507c9ee108855f6a",
+      "nanyx": "0.70",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
