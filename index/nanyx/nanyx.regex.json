@@ -46,6 +46,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.1.5",
+      "url": "https://github.com/nanyx-lang/regex/releases/download/v0.1.5/nanyx.regex-0.1.5.nyxpkg",
+      "sha256": "7f4b39c85b4c1a098c8781b05f56c6ffe4a86712e34cf6c712340644965aa024",
+      "nanyx": "0.70",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
