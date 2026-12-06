@@ -375,6 +375,19 @@
       },
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.76.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.76.0/nanyx.wasi-0.76.0.nyxpkg",
+      "sha256": "408b830674aa1655de24a9fd0e0a2360395f969e970aa26c8fa4ad73b2e2c1b4",
+      "nanyx": "=0.76.0",
+      "dependencies": {
+        "nanyx.cli": "0.76.0",
+        "nanyx.fs": "0.76.0",
+        "nanyx.http": "0.76.0"
+      },
+      "unlisted": false,
+      "available": true
     }
   ]
 }
