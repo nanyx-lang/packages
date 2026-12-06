@@ -1,0 +1,51 @@
+{
+  "name": "nanyx.html",
+  "repository": "https://github.com/nanyx-lang/nanyx",
+  "versions": [
+    {
+      "version": "0.71.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.71.0/nanyx.html-0.71.0.nyxpkg",
+      "sha256": "f2c039c70a165cfc2a21f599f50930e9adf4cd43c5f819b9c9c6eafec6dfa724",
+      "nanyx": "0.71",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    },
+    {
+      "version": "0.72.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.72.0/nanyx.html-0.72.0.nyxpkg",
+      "sha256": "d9b53c85ba08ef1aedb264d68dcb9e847c8d62175d90d6ea30c96304979ed3b8",
+      "nanyx": "0.72",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    },
+    {
+      "version": "0.73.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.73.0/nanyx.html-0.73.0.nyxpkg",
+      "sha256": "799e61436b0cd88e1bac4a78bd1f642b934c7be5459fc307d731626a550dfb32",
+      "nanyx": "0.73",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    },
+    {
+      "version": "0.74.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.74.0/nanyx.html-0.74.0.nyxpkg",
+      "sha256": "0b520a362a86b1902d1f330484b93435843269e50f063fe40682a2c50e85a57d",
+      "nanyx": "0.74",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    },
+    {
+      "version": "0.75.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.75.0/nanyx.html-0.75.0.nyxpkg",
+      "sha256": "9b4f23179e57dd1ebc6968b8b23436fd58d09513b6c5d59ecdd07b893e6679a4",
+      "nanyx": "0.75",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    }
+  ]
+}
