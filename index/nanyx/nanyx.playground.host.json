@@ -386,6 +386,17 @@
       },
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.81.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.81.0/nanyx.playground.host-0.81.0.nyxpkg",
+      "sha256": "b2236104edcb90c4a998c00106904f817dbe76a46c5ee5869f6ac47b0110422e",
+      "nanyx": "=0.81.0",
+      "dependencies": {
+        "nanyx.cli": "0.81.0"
+      },
+      "unlisted": false,
+      "available": true
     }
   ]
 }
