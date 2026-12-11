@@ -28,6 +28,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/nanyx-lang/redis/releases/download/v0.2.0/nanyx.redis-0.2.0.nyxpkg",
+      "sha256": "95cf39f6e6f24f6a52f5edcfad9c507342aca37bc0ee7692d184b1b1333f1a87",
+      "nanyx": "0.81",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
