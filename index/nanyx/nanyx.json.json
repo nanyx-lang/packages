@@ -118,6 +118,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.8.0",
+      "url": "https://github.com/nanyx-lang/json/releases/download/v0.8.0/nanyx.json-0.8.0.nyxpkg",
+      "sha256": "125359875abcd12ef29a98f00d96c9a33551e027dd912001ba7e92fc38be190a",
+      "nanyx": "0.83",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
