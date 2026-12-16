@@ -445,6 +445,18 @@
       },
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.83.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.83.0/nanyx.http.host-0.83.0.nyxpkg",
+      "sha256": "5332331527fa12d8e298b4e03fa6882d8782a60e0a39d919fb2136b86b603ec5",
+      "nanyx": "=0.83.0",
+      "dependencies": {
+        "nanyx.http": "0.83.0",
+        "nanyx.wasi": "0.83.0"
+      },
+      "unlisted": false,
+      "available": true
     }
   ]
 }
