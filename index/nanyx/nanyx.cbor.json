@@ -1,0 +1,15 @@
+{
+  "name": "nanyx.cbor",
+  "repository": "https://github.com/nanyx-lang/cbor",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/nanyx-lang/cbor/releases/download/v0.1.0/nanyx.cbor-0.1.0.nyxpkg",
+      "sha256": "2bef84bb1fedc4a5d3cb1109883435137a3d1f35413efb835bb5665040808d01",
+      "nanyx": "0.84",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    }
+  ]
+}

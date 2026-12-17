@@ -1,5 +1,18 @@
 {
   "name": "nanyx.surrealdb",
   "repository": "https://github.com/nanyx-lang/surrealdb",
-  "versions": []
+  "versions": [
+    {
+      "version": "0.1.1",
+      "url": "https://github.com/nanyx-lang/surrealdb/releases/download/v0.1.1/nanyx.surrealdb-0.1.1.nyxpkg",
+      "sha256": "49f5a0001714af694e80a81fbdf37fcecf424e3e13265de3a27c395d27cc6560",
+      "nanyx": "0.84",
+      "dependencies": {
+        "nanyx.json": "0.8",
+        "nanyx.http": "0.84"
+      },
+      "unlisted": false,
+      "available": true
+    }
+  ]
 }
