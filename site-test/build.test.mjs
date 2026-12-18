@@ -10,7 +10,12 @@ test("Pages output preserves the registry and serves the site from the root of i
   const output = join(root, "_site");
   assert.deepEqual(readFileSync(join(output, "config.json")), readFileSync(join(root, "config.json")));
   const source = readJsonFiles(root, "index");
-  assert.deepEqual(readJsonFiles(output, "index"), source);
+  const served = readJsonFiles(output, "index");
+  const names = served.get("index/names.json");
+  served.delete("index/names.json");
+  assert.deepEqual(served, source);
+  // Beside the index files, the name of every package they list.
+  assert.deepEqual(JSON.parse(names), { packages: [...source.values()].map((text) => JSON.parse(text).name).sort() });
   const html = readFileSync(join(output, "index.html"), "utf8");
   assert.match(html, /href="\/nanyx\.svg"/);
   assert.ok(existsSync(join(output, "nanyx.svg")));
