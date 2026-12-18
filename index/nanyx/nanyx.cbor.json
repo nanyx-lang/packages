@@ -10,6 +10,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/nanyx-lang/cbor/releases/download/v0.2.0/nanyx.cbor-0.2.0.nyxpkg",
+      "sha256": "bcf5627222a7a5a49d93aeb7af7f704017f61535fe83e34eb29809e82e5240e5",
+      "nanyx": "0.84",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
