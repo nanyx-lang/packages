@@ -66,6 +66,16 @@ Each package has one file, at `<index><namespace>/<name>.json`, where the namesp
 
 A client checks the hash of everything it downloads against `sha256`, and refuses it if they differ.
 
+### `names.json`
+
+```json
+{ "packages": ["acme.core", "acme.web"] }
+```
+
+`<index>names.json` lists the name of every package the index has a file for, sorted. An editor completes the package a
+script's `::install` line names from it. It is written when the site is built, from the index files, so it isn't in
+this repository. A client reading an index on disk, which has no build, lists its index files instead.
+
 ## Releasing a version
 
 A version is a release of the package's repository that has:

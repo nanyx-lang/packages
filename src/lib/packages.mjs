@@ -10,6 +10,15 @@ export const pagePath = (name) => `packages/${name}/`;
 // The newest version a resolution can pick: the last that is listed and available.
 const latestOf = (versions) => versions.filter((version) => version.available && !isUnlisted(version)).at(-1);
 
+/**
+ * The index's `names.json`: the name of every package it lists, sorted, as `{ "packages": [...] }`. It is written beside
+ * the index files when the site is built, so it lists what they do.
+ */
+export function namesFile(root) {
+  const names = [...readJsonFiles(root, "index").values()].map((text) => JSON.parse(text).name).sort();
+  return JSON.stringify({ packages: names }, null, 2) + "\n";
+}
+
 /** Every package in the index, by name, with what its page shows that the index file gives. */
 export function packages(root) {
   return [...readJsonFiles(root, "index")]
