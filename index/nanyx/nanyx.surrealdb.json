@@ -13,6 +13,18 @@
       },
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/nanyx-lang/surrealdb/releases/download/v0.2.0/nanyx.surrealdb-0.2.0.nyxpkg",
+      "sha256": "145becc3b762a6b90129956e3b1f39180cc3790d8bc472dc57c460803eaa22bf",
+      "nanyx": "0.86",
+      "dependencies": {
+        "nanyx.cbor": "0.2",
+        "nanyx.http": "0.86"
+      },
+      "unlisted": false,
+      "available": true
     }
   ]
 }
