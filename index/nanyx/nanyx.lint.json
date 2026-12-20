@@ -364,6 +364,17 @@
       },
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.88.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.88.0/nanyx.lint-0.88.0.nyxpkg",
+      "sha256": "f640ade42ef7f49f8fd5321fc91e1e2b56d2c4556684aa9abdc28ffcc497fe87",
+      "nanyx": "0.88",
+      "dependencies": {
+        "nanyx.analysis": "0.88.0"
+      },
+      "unlisted": false,
+      "available": true
     }
   ]
 }

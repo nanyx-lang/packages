@@ -154,6 +154,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.88.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.88.0/nanyx.html-0.88.0.nyxpkg",
+      "sha256": "f37c28bd429e027eed8bf4cf915380d90e72a4ff9004f46a3259c7172a5204c9",
+      "nanyx": "0.88",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
