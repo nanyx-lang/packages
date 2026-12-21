@@ -1,0 +1,15 @@
+{
+  "name": "nanyx.postgres",
+  "repository": "https://github.com/nanyx-lang/postgres",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/nanyx-lang/postgres/releases/download/v0.1.0/nanyx.postgres-0.1.0.nyxpkg",
+      "sha256": "c62b525ec6eb8b86532d26b11176c8462e15d5ff03d6b39171050f59de575867",
+      "nanyx": "0.88",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
+    }
+  ]
+}
