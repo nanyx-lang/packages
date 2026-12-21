@@ -10,6 +10,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.1.1",
+      "url": "https://github.com/nanyx-lang/postgres/releases/download/v0.1.1/nanyx.postgres-0.1.1.nyxpkg",
+      "sha256": "8f550e9931856e5e99ccdc0dd2f10a1deb790937adae313c01dbd885b9daddcb",
+      "nanyx": "0.88",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
