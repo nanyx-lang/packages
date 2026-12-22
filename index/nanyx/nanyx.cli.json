@@ -451,6 +451,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.90.0",
+      "url": "https://github.com/nanyx-lang/nanyx/releases/download/compiler/0.90.0/nanyx.cli-0.90.0.nyxpkg",
+      "sha256": "adb49ceef471b50598e4774cd4ac378ed1d45ec9f5e4b1976a9cd04ee0af53cb",
+      "nanyx": "0.90",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
