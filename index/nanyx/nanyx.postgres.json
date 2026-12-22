@@ -28,6 +28,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.3.0",
+      "url": "https://github.com/nanyx-lang/postgres/releases/download/v0.3.0/nanyx.postgres-0.3.0.nyxpkg",
+      "sha256": "e5e265c6d4ee779c661ba9e181aed1b2b87577219c54df2cf087fa140be55299",
+      "nanyx": "0.89",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
