@@ -37,6 +37,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.4.0",
+      "url": "https://github.com/nanyx-lang/postgres/releases/download/v0.4.0/nanyx.postgres-0.4.0.nyxpkg",
+      "sha256": "e4418f8224132685848ade0500ca0d9ae3ece394f5e301eb761ce2d0ba5f6f13",
+      "nanyx": "0.90",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
