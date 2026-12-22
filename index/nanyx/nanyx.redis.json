@@ -64,6 +64,15 @@
       "dependencies": {},
       "unlisted": false,
       "available": true
+    },
+    {
+      "version": "0.4.1",
+      "url": "https://github.com/nanyx-lang/redis/releases/download/v0.4.1/nanyx.redis-0.4.1.nyxpkg",
+      "sha256": "1e74e0d35484435a2ac47f43d3b2a35eb6cbb261fe1e5b4b812a33602366ea9c",
+      "nanyx": "0.88",
+      "dependencies": {},
+      "unlisted": false,
+      "available": true
     }
   ]
 }
